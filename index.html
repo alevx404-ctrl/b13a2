@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>assignment</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+  @keyframes beat {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.08);
+    }
+  }
+
+  .circle-beat {
+    animation: beat 1.4s ease-in-out infinite;
+  }
+</style>
+
+</head>
+<body class="body text-white font-sans">
+    <header class="bg-[#1A0B2E]">
+<nav class="flex items-center justify-between p-6 lg:px-20 border-b-2 border-[#412567]">
+
+  <!-- Logo -->
+  <h1 class="text-2xl font-bold sm:text-4xl">
+    Tech<span class="bg-[linear-gradient(to_bottom_left,#9100F8,#FB09B4,#F7E93F)] bg-clip-text text-transparent">Weave
+    </span>
+  </h1>
+
+  <!-- Nav links (hide on small) -->
+  <ul class="hidden lg:flex gap-10">
+    <li><a href="#">About</a></li>
+    <li><a href="#">Episodes</a></li>
+    <li><a href="#">Host</a></li>
+  </ul>
+
+<!-- Subscribe button (hide on small) -->
+<button class="hidden lg:flex items-center gap-1 
+               text-white 
+               bg-[linear-gradient(to_bottom_left,#9100F8,#FB09B4,#F7E93F)] 
+               px-6 py-3 rounded-full
+               hover:scale-105
+               hover:shadow-lg
+               transition duration-300 ease-in-out">
+  Subscribe
+  <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+  </svg>
+</button>
+
+
+  <!-- Hamburger (show only on small) -->
+  <button class="lg:hidden">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-8 h-8">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+        d="M4 6h16M4 12h16M4 18h16" />
+    </svg>
+  </button>
+
+</nav>
+
+    </header>
+
+    <main>
+        <!-- hero section -->
+<section class="relative bg-[url('./assets/hero-bg.png')] bg-cover bg-center py-24 lg:py-40 flex-col justify-center">
+
+<div class="relative mx-auto translate-y-10 lg:-translate-y-1 w-[200px] h-[200px] lg:w-[350px] lg:h-[350px]">
+
+  <img src="./assets/hero-circle.png" alt="" class="circle-beat w-full h-full">
+    <img
+    src="./assets/microphone.png"
+    alt="Microphone"
+    class="absolute inset-0 m-auto w-10 h-15 lg:w-16 lg:h-26"
+  >
+   <!-- NEW badge overlapping top-right -->
+<span
+  class="absolute
+         -top-0 -right-1
+         lg:top-2 lg:right-9
+         bg-[#00FF88] text-white
+         text-xl sm:text-2xl
+         font-semibold
+         px-3 py-1
+         rounded-full">
+  NEW
+</span>
+</div>
+
+<div class="flex flex-col mx-auto text-center mt-10 lg:mt-16 gap-4">
+  <h1 class="text-2xl font-bold sm:text-4xl">TechWave</h1>
+  <h4 class="text-16px">Your daily dose of tech insights, productivity hacks,<br> and personal growth</h4>
+<div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center mt-6">
+  
+  <!-- Spotify button -->
+  <button class="flex items-center gap-2 px-6 py-3 rounded-full 
+                 text-white 
+                 bg-[linear-gradient(to_bottom_left,#9100F8,#FB09B4,#F7E93F)] 
+                 hover:scale-105 transition-transform duration-300">
+    <img src="assets/spotify.png" alt="Spotify" class="w-5 h-5">
+    Listen on Spotify
+  </button>
+
+<!-- Subscribe button -->
+<button class="flex items-center gap-2 px-6 py-3 rounded-full
+               text-[#00FF88] 
+               border border-[#00FF88] 
+               hover:bg-[#00FF88]/10
+               hover:scale-105
+               hover:shadow-lg
+               transition duration-300 ease-in-out">
+  <img src="assets/message.png" alt="Subscribe" class="w-5 h-5">
+  Subscribe
+</button>
+
+</div>
+
+</div>
+</section>
+        <!-- ABOUT PODCAST -->
+<section class="py-20 bg-[#1A0B2E]">
+  <div class="max-w-5xl mx-auto px-6 sm:px-10">
+
+    <!-- Section Title -->
+    <h1 class="font-bold text-4xl sm:text-6xl text-center mb-10">
+      About the Podcast
+    </h1>
+
+    <!-- Description -->
+    <p
+      class="text-base sm:text-lg text-center leading-relaxed
+             text-gray-200
+             pb-20 border-b-2 border-[#412567]"
+    >
+      TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.
+      We break down complex topics into digestible insights, explore productivity strategies that actually work,
+      and share stories of personal growth from industry leaders.
+      <br><br>
+      Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+    </p>
+
+  </div>
+<div class="max-w-6xl mx-auto px-6 sm:px-10
+            grid grid-cols-2 sm:grid-cols-4
+            gap-10 mt-12">
+
+  <div class="flex flex-col items-center text-center gap-2">
+    <h1 class="text-4xl sm:text-6xl font-bold text-[#00FF88]">150K+</h1>
+    <p class="text-gray-300">Monthly Listeners</p>
+  </div>
+
+  <div class="flex flex-col items-center text-center gap-2">
+    <h1 class="text-4xl sm:text-6xl font-bold text-[#00FF88]">200+</h1>
+    <p class="text-gray-300">Episodes Published</p>
+  </div>
+
+  <div class="flex flex-col items-center text-center gap-2">
+    <h1 class="text-4xl sm:text-6xl font-bold text-[#00FF88]">4.9★</h1>
+    <p class="text-gray-300">Average Rating</p>
+  </div>
+
+
+  <div class="flex flex-col items-center text-center gap-2">
+    <h1 class="text-4xl sm:text-6xl font-bold text-[#00FF88]">50+</h1>
+    <p class="text-gray-300">Industry Experts</p>
+  </div>
+
+</div>
+
+</section>
+        <!-- why choose techwave cards -->
+<section class="bg-[#230E3D]">
+  <div class="max-w-7xl mx-auto px-6 sm:px-10 py-20">
+    <h1 class="text-6xl font-bold text-center">Why Choose TechWave</h1>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-12">
+
+  <!-- 1 (tall card, left) -->
+<div class="bg-[#351165] p-6 rounded-xl
+            flex flex-col items-center justify-center
+            text-center gap-4
+            lg:row-span-2">
+  <img src="assets/headphone.png" alt="">
+  <h1 class="text-2xl font-bold">Premium Audio Quality</h1>
+  <p>
+    Experience crystal-clear sound with professional-grade recording equipment
+    and expert audio engineering.
+  </p>
+</div>
+
+
+  <!-- 2 (top right) -->
+  <div class="bg-[#351165] p-6 rounded-xl
+              flex flex-col items-center text-center gap-4 lg:col-span-2">
+    <img src="assets/device.png" alt="">
+    <h1 class="text-2xl font-bold">Mobile Friendly</h1>
+    <p>Listen on the go with seamless mobile experience.</p>
+  </div>
+
+  <!-- 3 (below 2) -->
+  <div class="bg-[#351165] p-6 rounded-xl
+              flex flex-col items-center text-center gap-4 lg:col-span-2">
+    <img src="assets/location.png" alt="">
+    <h1 class="text-2xl font-bold">Global Community</h1>
+    <p>Connect with tech enthusiasts from over 120 countries.</p>
+  </div>
+
+  <!-- 4 (wide card, bottom left) -->
+  <div class="bg-[#351165] p-6 rounded-xl
+              flex flex-col items-center text-center gap-4
+              lg:col-span-2">
+    <img src="assets/headphone.png" alt="">
+    <h1 class="text-2xl font-bold">Exclusive Interviews</h1>
+    <p>
+      Get unprecedented access to industry titans, startup founders,<br>
+      and tech visionaries through deep, honest conversations.
+    </p>
+  </div>
+
+  <!-- 5 (bottom right) -->
+  <div class="bg-[#351165] p-6 rounded-xl
+              flex flex-col items-center text-center gap-4">
+    <img src="assets/resource.png" alt="">
+    <h1 class="text-2xl font-bold">Rich Resources</h1>
+    <p>Access transcripts, notes, and extra materials.</p>
+  </div>
+
+</div>
+
+</section>
+        <!-- featured vids -->
+<section class="py-20 bg-[#1A0B2E]">
+<div class="max-w-6xl mx-auto px-6 sm:px-10">
+  <h1 class="text-4xl sm:text-6xl font-bold text-center mb-12">
+    Latest Episodes
+  </h1>
+
+  <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <!-- Card 1 -->
+    <div class="bg-[#351165] rounded-xl overflow-hidden">
+
+      <!-- Thumbnail (clickable) -->
+      <a
+        href="https://youtu.be/QOKLW5ITEiI?si=4NofS7OuvvnVY2yi"
+        target="_blank"
+        class="block relative h-48"
+      >
+        <img
+          src="https://img.youtube.com/vi/QOKLW5ITEiI/maxresdefault.jpg"
+          alt=""
+          class="w-full h-full object-cover"
+        />
+
+        <!-- Play button -->
+    
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 24 24"
+         stroke-width="1.5"
+         stroke="currentColor"
+         class="absolute inset-0 m-auto w-14 h-14
+                bg-[linear-gradient(to_bottom_left,#9100F8,#FB09B4,#F7E93F)]
+                p-2 rounded-full text-white">
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M15.91 11.672a.375.375 0 0 1 0 .656l-5.603 3.113a.375.375 0 0 1-.557-.328V8.887c0-.286.307-.466.557-.327l5.603 3.112Z" />
+    </svg>
+      </a>
+
+      <!-- Content -->
+      <div class="p-6 flex flex-col gap-3">
+        <h2 class="text-xl font-bold">
+          The Future of AI in Everyday Life
+        </h2>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          We explore how artificial intelligence is reshaping productivity,
+          creativity, and human interaction.
+        </p>
+        <time class="text-sm text-[#00FF88] flex items-center gap-2">
+          <img src="assets/clock.png">16 min · 1 year ago
+        </time>
+      </div>
+
+    </div>
+    <!-- Card 2 -->
+    <div class="bg-[#351165] rounded-xl overflow-hidden">
+
+      <!-- Thumbnail (clickable) -->
+      <a
+        href="https://youtu.be/ObA4ne4TVsE?si=3Il3V_q-pHc5SBwm"
+        target="_blank"
+        class="block relative h-48"
+      >
+        <img
+          src="https://img.youtube.com/vi/ObA4ne4TVsE/maxresdefault.jpg"
+          alt=""
+          class="w-full h-full object-cover"
+        />
+
+        <!-- Play button -->
+    
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 24 24"
+         stroke-width="1.5"
+         stroke="currentColor"
+         class="absolute inset-0 m-auto w-14 h-14
+                bg-[linear-gradient(to_bottom_left,#9100F8,#FB09B4,#F7E93F)]
+                p-2 rounded-full text-white">
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M15.91 11.672a.375.375 0 0 1 0 .656l-5.603 3.113a.375.375 0 0 1-.557-.328V8.887c0-.286.307-.466.557-.327l5.603 3.112Z" />
+    </svg>
+      </a>
+
+      <!-- Content -->
+      <div class="p-6 flex flex-col gap-3">
+        <h2 class="text-xl font-bold">
+          Building Better Habits for Remote Work
+        </h2>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Practical strategies for staying productive and maintaining work-life balance in a remote environment.
+        </p>
+        <time class="text-sm text-[#00FF88] flex items-center gap-2">
+          <img src="assets/clock.png">10:10 min · 8 months ago
+        </time>
+      </div>
+
+    </div>
+    <!-- Card 3 -->
+    <div class="bg-[#351165] rounded-xl overflow-hidden">
+
+      <!-- Thumbnail  -->
+      <a
+        href="https://youtu.be/WvGHbDpv24k?si=Xw73dnGtACG6ytc6"
+        target="_blank"
+        class="block relative h-48"
+      >
+        <img
+          src="https://img.youtube.com/vi/WvGHbDpv24k/maxresdefault.jpg"
+          alt=""
+          class="w-full h-full object-cover"
+        />
+
+        <!-- Play button -->
+    
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 24 24"
+         stroke-width="1.5"
+         stroke="currentColor"
+         class="absolute inset-0 m-auto w-14 h-14
+                bg-[linear-gradient(to_bottom_left,#9100F8,#FB09B4,#F7E93F)]
+                p-2 rounded-full text-white">
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M15.91 11.672a.375.375 0 0 1 0 .656l-5.603 3.113a.375.375 0 0 1-.557-.328V8.887c0-.286.307-.466.557-.327l5.603 3.112Z" />
+    </svg>
+      </a>
+
+      <!-- Content -->
+      <div class="p-6 flex flex-col gap-3">
+        <h2 class="text-xl font-bold">
+          Career Growth in Tech: A Roadmap
+        </h2>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Expert advice on navigating your tech career from junior developer to senior leadership roles.
+        </p>
+        <time class="text-sm text-[#00FF88] flex items-center gap-2">
+          <img src="assets/clock.png"> 11:48 min · 5 months ago
+        </time>
+      </div>
+
+    </div> 
+  </div>
+</div>
+
+</section>
+
+<!-- Meet the host -->
+<section class="bg-[#1A0B2E]">
+  <div class="max-w-6xl mx-auto px-6 sm:px-10 py-20">
+
+    <h1 class="text-4xl sm:text-5xl text-center font-bold mb-12">
+      Meet the Host
+    </h1>
+
+    <div
+      class="flex flex-col lg:flex-row
+             items-center lg:items-start
+             gap-8
+             bg-[#351165]
+             p-6 sm:p-10
+             rounded-xl"
+    >
+
+      <!-- Host image -->
+      <img
+        src="assets/host.png"
+        alt="Host"
+        class="w-40 h-40 sm:w-48 sm:h-48
+               object-cover rounded-full
+               flex-shrink-0"
+      />
+
+      <!-- Content -->
+      <div class="text-center lg:text-left">
+
+        <h2 class="text-2xl font-bold mb-2">
+          Alex Kumar
+        </h2>
+
+        <p class="text-gray-300 leading-relaxed">
+          Tech entrepreneur, productivity expert, and lifelong learner.
+          Alex has been in the tech industry for over 10 years, working with
+          startups and Fortune 500 companies. Through TechWave, Alex shares
+          insights from industry leaders and practical advice for anyone
+          looking to grow in tech.
+        </p>
+
+        <!-- Social links -->
+        <div class="flex justify-center lg:justify-start gap-4 mt-6">
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white/20">
+            <img src="assets/linkedin.png" alt="LinkedIn" class="w-5 h-5">
+          </a>
+
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white/20">
+            <img src="assets/x.png" alt="Twitter" class="w-5 h-5">
+          </a>
+
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white/20">
+            <img src="assets/instagram.png" alt="Instagram" class="w-5 h-5">
+          </a>
+
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white/20">
+            <img src="assets/youtube.png" alt="YouTube" class="w-5 h-5">
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    </main>
+
+<footer>
+  <div
+    class="bg-[url('./assets/hero-bg.png')]
+           
+           bg-[length:140%]
+           bg-[position:center_29%]
+           min-h-[360px]
+           py-20 sm:py-28
+           px-6
+           flex flex-col items-center justify-center gap-6
+           text-center text-gray-400"
+  >
+
+    <!-- Brand -->
+    <h1 class="text-2xl sm:text-4xl font-bold text-white">
+      Tech<span class="bg-[linear-gradient(to_bottom_left,#9100F8,#FB09B4,#F7E93F)] bg-clip-text text-transparent">
+        Weave
+      </span>
+    </h1>
+
+    <!-- Podcast links -->
+    <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 items-center">
+      <a href="#" class="flex items-center gap-2 text-sm hover:text-white transition">
+        <img src="assets/spotify.png" alt="Spotify" class="w-5 h-5">
+        Spotify
+      </a>
+
+      <a href="#" class="flex items-center gap-2 text-sm hover:text-white transition">
+        <img src="assets/apple-podcast.png" alt="Apple Podcasts" class="w-5 h-5">
+        Apple Podcasts
+      </a>
+
+      <a href="#" class="flex items-center gap-2 text-sm hover:text-white transition">
+        <img src="assets/youtube-podcast.png" alt="YouTube" class="w-5 h-5">
+        YouTube
+      </a>
+
+      <a href="#" class="flex items-center gap-2 text-sm hover:text-white transition">
+        <img src="assets/twitter.png" alt="Twitter" class="w-5 h-5">
+        Twitter
+      </a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="text-xs sm:text-sm text-gray-500 mt-2">
+      © 2026 TechWave Podcast. All rights reserved.
+    </p>
+
+  </div>
+</footer>
+
+
+
+</body>
+</html>
